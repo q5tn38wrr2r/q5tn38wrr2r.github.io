@@ -1,0 +1,1544 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>二次元隐藏部位清新照片_二次元清新影像社区_动漫摄影创作平台</title>
+<meta name="description" content="二次元隐藏部位清新照片官方网站，聚焦二次元影像创作与清新摄影内容的视频品牌平台，汇集创作者、原创企划与高清影像内容生态。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23f6c1d0'/%3E%3Ccircle cx='24' cy='27' r='6' fill='%23fff'/%3E%3Ccircle cx='42' cy='27' r='6' fill='%23fff'/%3E%3Cpath d='M18 42c6 7 22 7 28 0' stroke='%23c2185b' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --pink:#f6c1d0;
+    --pink-deep:#e0708f;
+    --pink-soft:#fdeef2;
+    --lilac:#cdb6ec;
+    --lilac-soft:#f2ecfa;
+    --ink:#2c2433;
+    --ink-soft:#6b6076;
+    --line:#ecd9e4;
+    --bg:#fffafc;
+    --card:#ffffff;
+    --radius:18px;
+    --shadow:0 12px 32px rgba(160,110,140,.12);
+    --header-h:122px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;display:block;}
+  a{color:inherit;text-decoration:none;}
+  h1,h2,h3,h4{margin:0 0 .5em;line-height:1.35;font-weight:800;}
+  p{margin:0 0 1em;}
+  ul{margin:0;padding:0;list-style:none;}
+  button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit;}
+  :focus-visible{outline:3px solid var(--lilac);outline-offset:2px;}
+
+  .wrap{width:min(1180px,92vw);margin:0 auto;}
+  section[id]{scroll-margin-top:calc(var(--header-h) + 18px);}
+
+  /* ===== S1 吸顶公告 + 页头 ===== */
+  .site-top{
+    position:sticky;top:0;z-index:60;
+    background:rgba(255,250,252,.94);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .notice{
+    background:linear-gradient(90deg,#e0708f,#b07fd6);
+    color:#fff;font-size:13px;
+  }
+  .notice-inner{
+    display:flex;align-items:center;gap:10px;
+    padding:7px 0;overflow:hidden;
+  }
+  .notice-tag{
+    flex:0 0 auto;background:rgba(255,255,255,.22);
+    border-radius:999px;padding:1px 10px;font-size:12px;font-weight:700;
+  }
+  .notice-list{display:flex;gap:28px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .notice-list li{display:inline-flex;gap:6px;align-items:center;}
+  .notice-list li::before{content:"";width:5px;height:5px;border-radius:50%;background:#fff;opacity:.8;}
+
+  header.site-header{background:transparent;}
+  .header-inner{
+    display:flex;align-items:center;gap:24px;
+    padding:14px 0;
+  }
+  .brand{display:flex;align-items:center;gap:12px;flex:0 0 auto;}
+  .brand-mark{
+    width:44px;height:44px;border-radius:14px;
+    background:linear-gradient(140deg,#f9b8cc,#c7a8ee);
+    display:grid;place-items:center;color:#fff;font-weight:900;font-size:19px;
+    box-shadow:0 6px 16px rgba(200,140,180,.35);
+  }
+  .brand-name{font-size:18px;font-weight:900;letter-spacing:.5px;line-height:1.2;}
+  .brand-sub{font-size:11px;color:var(--ink-soft);letter-spacing:2px;}
+
+  nav.main-nav{margin-left:auto;}
+  .nav-list{display:flex;gap:22px;font-size:14.5px;font-weight:600;}
+  .nav-list a{position:relative;padding:4px 0;color:var(--ink-soft);transition:color .2s;}
+  .nav-list a:hover{color:var(--pink-deep);}
+  .nav-list a::after{
+    content:"";position:absolute;left:0;right:0;bottom:-2px;height:2px;
+    background:linear-gradient(90deg,#e0708f,#b07fd6);border-radius:2px;
+    transform:scaleX(0);transform-origin:left;transition:transform .25s;
+  }
+  .nav-list a:hover::after{transform:scaleX(1);}
+
+  .header-tools{display:flex;align-items:center;gap:10px;flex:0 0 auto;}
+  .search-box{
+    display:flex;align-items:center;gap:6px;
+    background:#fff;border:1px solid var(--line);border-radius:999px;
+    padding:6px 8px 6px 14px;box-shadow:0 4px 14px rgba(190,150,175,.10);
+  }
+  .search-box input{
+    border:none;outline:none;background:none;width:150px;font-size:13.5px;color:var(--ink);
+  }
+  .search-box input::placeholder{color:#b9a9b8;}
+  .search-btn{
+    background:linear-gradient(135deg,#e0708f,#b07fd6);color:#fff;
+    border-radius:999px;padding:5px 13px;font-size:13px;font-weight:700;
+  }
+  .search-tip{
+    font-size:12px;color:var(--pink-deep);font-weight:600;
+    margin:-2px 0 6px;min-height:18px;
+  }
+  .nav-toggle{
+    display:none;width:42px;height:42px;border-radius:12px;
+    border:1px solid var(--line);background:#fff;color:var(--ink);
+    font-size:20px;line-height:1;
+  }
+
+  /* ===== S2 首屏 ===== */
+  .hero{
+    padding:56px 0 20px;
+    position:relative;overflow:hidden;
+  }
+  .hero::before{
+    content:"";position:absolute;inset:0;
+    background:
+      radial-gradient(560px 320px at 8% 6%,rgba(246,193,208,.55),transparent 70%),
+      radial-gradient(520px 300px at 92% 18%,rgba(205,182,236,.45),transparent 70%);
+    pointer-events:none;
+  }
+  .hero-grid{
+    position:relative;display:grid;gap:44px;
+    grid-template-columns:minmax(0,5fr) minmax(0,5fr);
+    align-items:center;
+  }
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:8px;
+    background:#fff;border:1px solid var(--line);
+    border-radius:999px;padding:5px 14px;font-size:12.5px;font-weight:700;
+    color:var(--pink-deep);box-shadow:0 4px 12px rgba(200,150,180,.14);
+  }
+  .eyebrow span.dot{width:7px;height:7px;border-radius:50%;background:#6ec7a5;}
+  h1.hero-title{
+    font-size:clamp(28px,4.2vw,46px);
+    letter-spacing:.5px;margin:18px 0 14px;
+    background:linear-gradient(110deg,#3a2b3f 30%,#b05a80 62%,#8d6bc0 88%);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  .hero-lead{
+    font-size:15.5px;color:var(--ink-soft);max-width:38em;
+  }
+  .hero-intro{
+    margin-top:18px;background:#fff;border:1px solid var(--line);
+    border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow);
+    font-size:14.5px;color:#4a3f52;
+  }
+  .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px;}
+  .btn{
+    display:inline-flex;align-items:center;gap:8px;
+    border-radius:999px;padding:11px 22px;font-size:14px;font-weight:800;
+    transition:transform .2s,box-shadow .2s;
+  }
+  .btn-primary{
+    background:linear-gradient(135deg,#e0708f,#b07fd6);color:#fff;
+    box-shadow:0 10px 24px rgba(190,120,170,.32);
+  }
+  .btn-ghost{background:#fff;border:1.5px solid var(--pink);color:#b0507a;}
+  .btn:hover{transform:translateY(-2px);}
+
+  .hero-stats{
+    display:grid;grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:12px;margin-top:24px;
+  }
+  .stat{
+    background:#fff;border:1px solid var(--line);border-radius:14px;
+    padding:12px 14px;text-align:left;
+  }
+  .stat b{display:block;font-size:22px;color:#a94b74;line-height:1.2;letter-spacing:.5px;}
+  .stat small{font-size:12px;color:var(--ink-soft);}
+
+  .hero-visual{position:relative;}
+  .hero-frame{
+    border-radius:24px;overflow:hidden;border:6px solid #fff;
+    box-shadow:0 24px 60px rgba(160,110,140,.30);
+    transform:rotate(-1deg);
+    aspect-ratio:4/3;
+  }
+  .hero-frame img{width:100%;height:100%;object-fit:cover;}
+  .hero-badge{
+    position:absolute;right:-8px;bottom:-16px;
+    background:#fff;border:1px solid var(--line);border-radius:16px;
+    padding:10px 16px;font-size:12.5px;font-weight:700;color:#8d5a7c;
+    box-shadow:var(--shadow);display:flex;align-items:center;gap:8px;
+  }
+  .hero-badge i{width:9px;height:9px;border-radius:50%;background:#6ec7a5;display:inline-block;}
+
+  /* ===== 通用板块标题 ===== */
+  .section{padding:52px 0;}
+  .section-head{display:flex;align-items:flex-end;gap:18px;flex-wrap:wrap;margin-bottom:26px;}
+  .section-head h2{
+    font-size:clamp(22px,2.6vw,30px);letter-spacing:.4px;
+  }
+  .section-head h2 em{
+    font-style:normal;color:var(--pink-deep);
+  }
+  .section-head p{color:var(--ink-soft);font-size:14px;margin:0;flex:1 1 260px;min-width:200px;}
+  .section-head .link-more{
+    font-size:13.5px;font-weight:800;color:#a94b74;
+    border-bottom:2px solid var(--pink);padding-bottom:2px;
+  }
+  .chip{
+    display:inline-block;background:var(--pink-soft);color:#b0507a;
+    font-size:12px;font-weight:700;border-radius:999px;padding:2px 10px;
+  }
+  .chip.lilac{background:var(--lilac-soft);color:#7a5aa8;}
+
+  /* ===== 焦点内容（1大 + 文字推荐） ===== */
+  .focus-grid{
+    display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);
+    gap:26px;align-items:start;
+  }
+  .focus-main{
+    background:#fff;border:1px solid var(--line);border-radius:22px;overflow:hidden;
+    box-shadow:var(--shadow);
+  }
+  .focus-main .cover{position:relative;aspect-ratio:16/9;overflow:hidden;}
+  .focus-main .cover img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+  .focus-main:hover .cover img{transform:scale(1.04);}
+  .cover-mask{
+    position:absolute;inset:auto 0 0 0;height:58%;
+    background:linear-gradient(transparent,rgba(44,36,51,.78));
+  }
+  .cover-title{
+    position:absolute;left:16px;right:16px;bottom:14px;color:#fff;
+    font-size:17px;font-weight:800;text-shadow:0 2px 10px rgba(0,0,0,.35);
+  }
+  .play-mark{
+    position:absolute;top:14px;left:14px;
+    background:rgba(255,255,255,.9);color:#e0708f;
+    border-radius:999px;padding:3px 12px;font-size:12px;font-weight:800;
+  }
+  .focus-main .body{padding:16px 18px 18px;}
+  .meta-line{display:flex;flex-wrap:wrap;gap:10px;font-size:12.5px;color:var(--ink-soft);margin:10px 0 12px;}
+  .meta-line b{color:#a94b74;}
+  .actions{display:flex;flex-wrap:wrap;gap:8px;}
+  .act{
+    display:inline-flex;align-items:center;gap:5px;
+    border:1px solid var(--line);background:#fff;border-radius:999px;
+    padding:5px 12px;font-size:12.5px;font-weight:700;color:#6b6076;
+    transition:all .2s;
+  }
+  .act:hover{border-color:var(--pink);color:#b0507a;background:var(--pink-soft);}
+  .act.on{background:var(--pink-soft);border-color:var(--pink);color:#c2185b;}
+  .act.on svg{fill:#e0708f;}
+
+  .focus-list{display:grid;gap:12px;}
+  .mini-card{
+    display:grid;grid-template-columns:minmax(0,1fr) 92px;gap:14px;
+    background:#fff;border:1px solid var(--line);border-radius:16px;padding:13px 14px;
+    transition:transform .2s,box-shadow .2s;
+  }
+  .mini-card:hover{transform:translateY(-3px);box-shadow:var(--shadow);}
+  .mini-card h3{font-size:14.5px;margin-bottom:5px;}
+  .mini-card p{font-size:12.5px;color:var(--ink-soft);margin:0 0 8px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;}
+  .mini-card .thumb{
+    width:92px;aspect-ratio:16/11;border-radius:10px;overflow:hidden;align-self:start;
+    border:1px solid var(--line);
+  }
+  .mini-card .thumb img{width:100%;height:100%;object-fit:cover;}
+  .mini-meta{font-size:11.5px;color:#9a8ba0;display:flex;gap:8px;flex-wrap:wrap;}
+
+  /* ===== 关键词解析长文 ===== */
+  .explain{
+    background:linear-gradient(160deg,#fff,var(--lilac-soft) 120%);
+    border:1px solid var(--line);border-radius:24px;padding:30px clamp(18px,3vw,40px);
+  }
+  .explain h3{font-size:17.5px;color:#8d5a7c;margin-top:1.3em;}
+  .explain h3:first-of-type{margin-top:.2em;}
+  .explain p{font-size:14.8px;color:#4a3f52;text-align:justify;}
+  .explain-grid{
+    display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:20px 0 6px;
+  }
+  .explain-grid div{
+    background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px;font-size:13px;color:#5d5064;
+  }
+  .explain-grid b{color:#a94b74;display:block;margin-bottom:2px;}
+
+  /* ===== 视频流 三列等高卡片 ===== */
+  .video-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;}
+  .vcard{
+    background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;
+    display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+  }
+  .vcard:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+  .vcard .cover{position:relative;aspect-ratio:16/9;overflow:hidden;}
+  .vcard .cover img{width:100%;height:100%;object-fit:cover;}
+  .vcard .body{padding:14px 15px 16px;display:flex;flex-direction:column;gap:8px;flex:1 1 auto;}
+  .vcard h3{font-size:15px;margin:0;}
+  .vcard p{font-size:12.8px;color:var(--ink-soft);margin:0;flex:1 1 auto;}
+  .tagrow{display:flex;flex-wrap:wrap;gap:6px;}
+  .tagrow span{font-size:11px;background:var(--pink-soft);color:#b0507a;border-radius:6px;padding:1px 8px;font-weight:700;}
+  .tagrow span.alt{background:var(--lilac-soft);color:#7a5aa8;}
+  .vcard .vmeta{font-size:11.8px;color:#9a8ba0;display:flex;gap:10px;flex-wrap:wrap;}
+  .vcard .actions{margin-top:2px;}
+
+  /* ===== 文字视频列表 ===== */
+  .textlist{display:grid;gap:0;background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;}
+  .trow{
+    display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:16px;align-items:center;
+    padding:15px 18px;border-bottom:1px dashed var(--line);
+  }
+  .trow:last-child{border-bottom:none;}
+  .trow:hover{background:var(--pink-soft);}
+  .trow .no{
+    font-size:17px;font-weight:900;color:#d8b6c8;font-style:italic;
+  }
+  .trow h3{font-size:14.8px;margin:0 0 3px;}
+  .trow p{font-size:12.6px;color:var(--ink-soft);margin:0;}
+  .trow .tmeta{
+    text-align:right;font-size:11.8px;color:#9a8ba0;white-space:nowrap;
+  }
+
+  /* ===== 专题/企划 ===== */
+  .topic-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;}
+  .topic{
+    background:#fff;border:1px solid var(--line);border-radius:20px;padding:20px 22px;
+    box-shadow:0 6px 20px rgba(190,150,175,.08);
+  }
+  .topic.featured{
+    display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0;padding:0;overflow:hidden;
+  }
+  .topic.featured .topic-img{aspect-ratio:auto;min-height:100%;}
+  .topic.featured .topic-img img{width:100%;height:100%;object-fit:cover;}
+  .topic.featured .topic-body{padding:22px;}
+  .topic-head{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:8px;}
+  .topic h3{font-size:17px;margin:0;}
+  .status{
+    font-size:11.5px;font-weight:800;border-radius:999px;padding:1px 10px;
+    background:#e6f6ee;color:#2f8f62;
+  }
+  .status.wait{background:#fff2e0;color:#b5762a;}
+  .topic p{font-size:13.5px;color:var(--ink-soft);}
+  .topic ul{display:grid;gap:7px;margin-top:10px;}
+  .topic ul li{
+    font-size:13.2px;padding-left:16px;position:relative;color:#4a3f52;
+  }
+  .topic ul li::before{
+    content:"";position:absolute;left:0;top:.62em;width:6px;height:6px;border-radius:2px;
+    background:linear-gradient(135deg,#e0708f,#b07fd6);
+  }
+
+  /* ===== 创作者矩阵 双列简介 ===== */
+  .authors{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;}
+  .author{
+    display:grid;grid-template-columns:64px minmax(0,1fr);gap:16px;
+    background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px;
+    transition:box-shadow .2s,transform .2s;
+  }
+  .author:hover{box-shadow:var(--shadow);transform:translateY(-3px);}
+  .avatar{
+    width:64px;height:64px;border-radius:50%;display:grid;place-items:center;
+    color:#fff;font-weight:900;font-size:22px;letter-spacing:1px;
+  }
+  .author h3{font-size:16px;margin:0 0 2px;display:flex;align-items:center;gap:8px;flex-wrap:wrap;}
+  .author h3 .field{font-size:11px;background:var(--lilac-soft);color:#7a5aa8;border-radius:6px;padding:1px 8px;font-weight:700;}
+  .author .nums{font-size:12px;color:#9a8ba0;display:flex;gap:12px;margin:4px 0 8px;}
+  .author p{font-size:13px;color:var(--ink-soft);margin:0 0 10px;}
+  .author .act{font-size:12px;}
+
+  /* ===== 用户评价 双列短评 ===== */
+  .comments{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;}
+  .comment{
+    background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 18px;
+    position:relative;
+  }
+  .comment .who{display:flex;align-items:center;gap:10px;margin-bottom:8px;}
+  .comment .dot{
+    width:30px;height:30px;border-radius:50%;display:grid;place-items:center;
+    font-size:13px;font-weight:900;color:#fff;
+  }
+  .comment .who b{font-size:13.5px;}
+  .comment .who small{font-size:11.5px;color:#9a8ba0;display:block;line-height:1.2;}
+  .comment p{font-size:13.4px;margin:0;color:#4a3f52;}
+  .comment .score{color:#e0708f;font-size:12.5px;font-weight:800;margin-top:8px;}
+
+  /* ===== 数据榜单 ===== */
+  .rank-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;}
+  .rank{
+    background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px 20px;
+  }
+  .rank h3{font-size:15px;display:flex;align-items:center;gap:8px;margin-bottom:12px;}
+  .rank h3 i{width:8px;height:18px;border-radius:4px;background:linear-gradient(180deg,#e0708f,#b07fd6);display:inline-block;}
+  .rank li{display:flex;align-items:center;gap:10px;padding:7px 0;border-bottom:1px dashed var(--line);font-size:13.2px;}
+  .rank li:last-child{border-bottom:none;}
+  .rank li b{width:18px;color:#d8b6c8;font-style:italic;}
+  .rank li span{color:#9a8ba0;margin-left:auto;font-size:12px;}
+
+  /* ===== FAQ ===== */
+  .faq{display:grid;gap:10px;}
+  details{
+    background:#fff;border:1px solid var(--line);border-radius:14px;padding:0 18px;
+    transition:border-color .2s;
+  }
+  details[open]{border-color:var(--pink);}
+  summary{
+    cursor:pointer;list-style:none;padding:14px 0;font-weight:800;font-size:14.5px;
+    display:flex;align-items:center;justify-content:space-between;gap:12px;
+  }
+  summary::-webkit-details-marker{display:none;}
+  summary::after{content:"+";font-size:19px;color:var(--pink-deep);font-weight:400;line-height:1;}
+  details[open] summary::after{content:"−";}
+  details p{font-size:13.4px;color:var(--ink-soft);margin:0 0 14px;}
+
+  /* ===== 品牌动态 / 合作 ===== */
+  .news-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;}
+  .news{
+    background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 18px;
+  }
+  .news time{font-size:11.8px;color:#b08aa0;font-weight:700;}
+  .news h3{font-size:14.5px;margin:6px 0 6px;}
+  .news p{font-size:12.8px;color:var(--ink-soft);margin:0;}
+  .partners{display:flex;flex-wrap:wrap;gap:12px;}
+  .partner{
+    background:#fff;border:1px solid var(--line);border-radius:999px;
+    padding:8px 18px;font-size:13px;font-weight:800;color:#8d5a7c;
+  }
+
+  /* ===== 投稿 / 订阅 ===== */
+  .cta{
+    background:linear-gradient(120deg,#fbd8e2,#e4d7f7);
+    border-radius:24px;padding:32px clamp(20px,4vw,48px);
+    display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);
+    gap:26px;align-items:center;
+  }
+  .cta h2{font-size:clamp(20px,2.4vw,27px);color:#5b3f52;margin-bottom:10px;}
+  .cta p{font-size:14px;color:#6b5a66;margin:0;}
+  .cta form{display:flex;gap:10px;flex-wrap:wrap;}
+  .cta input[type="text"]{
+    flex:1 1 200px;border:1.5px solid #fff;border-radius:999px;padding:11px 18px;
+    font-size:14px;background:rgba(255,255,255,.92);outline:none;color:var(--ink);
+  }
+  .cta input[type="text"]:focus{border-color:var(--pink-deep);}
+
+  /* ===== 页脚 ===== */
+  footer.site-footer{
+    background:#2c2433;color:#d8ccdc;margin-top:56px;padding:44px 0 26px;font-size:13.4px;
+  }
+  .footer-grid{display:grid;grid-template-columns:1.6fr repeat(3,1fr);gap:28px;}
+  footer h4{color:#fff;font-size:14.5px;margin-bottom:12px;}
+  footer li{margin-bottom:7px;}
+  footer a:hover{color:var(--pink);}
+  .footer-brand{display:flex;align-items:center;gap:10px;margin-bottom:12px;}
+  .footer-brand .brand-mark{box-shadow:none;}
+  .footer-desc{font-size:12.8px;color:#b3a6bb;line-height:1.85;}
+  .footer-bottom{
+    border-top:1px solid #453a4e;margin-top:30px;padding-top:18px;
+    display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;
+    font-size:12.2px;color:#9f93a8;
+  }
+
+  /* ===== 回到顶部 ===== */
+  #toTop{
+    position:fixed;right:22px;bottom:24px;width:46px;height:46px;border-radius:50%;
+    background:linear-gradient(135deg,#e0708f,#b07fd6);color:#fff;font-size:18px;
+    box-shadow:0 10px 24px rgba(170,110,150,.4);display:grid;place-items:center;
+    opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:50;
+  }
+  #toTop.show{opacity:1;pointer-events:auto;}
+  #toTop:hover{transform:translateY(-3px);}
+
+  /* ===== Toast ===== */
+  #toast{
+    position:fixed;left:50%;bottom:88px;transform:translate(-50%,16px);
+    background:#2c2433;color:#fff;border-radius:999px;padding:10px 22px;
+    font-size:13.5px;font-weight:700;opacity:0;pointer-events:none;
+    transition:opacity .25s,transform .25s;z-index:80;box-shadow:0 12px 30px rgba(0,0,0,.28);
+    max-width:86vw;text-align:center;
+  }
+  #toast.show{opacity:1;transform:translate(-50%,0);}
+
+  /* ===== 弹窗 ===== */
+  .modal{
+    position:fixed;inset:0;z-index:90;display:none;
+    background:rgba(44,36,51,.5);backdrop-filter:blur(4px);
+    padding:24px;overflow:auto;
+  }
+  .modal.open{display:grid;place-items:center;}
+  .modal-box{
+    background:#fff;border-radius:22px;padding:26px clamp(18px,3vw,32px);
+    width:min(520px,100%);box-shadow:0 26px 60px rgba(60,30,50,.35);
+    position:relative;
+  }
+  .modal-box h3{font-size:19px;margin-bottom:6px;}
+  .modal-box p{font-size:13.8px;color:var(--ink-soft);}
+  .modal-close{
+    position:absolute;top:12px;right:14px;font-size:23px;color:#a08fa8;line-height:1;
+  }
+  .modal-box textarea{
+    width:100%;min-height:110px;border:1px solid var(--line);border-radius:12px;
+    padding:12px;font-family:inherit;font-size:13.8px;resize:vertical;outline:none;
+  }
+  .modal-box textarea:focus{border-color:var(--pink);}
+  .share-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px;}
+  .share-row button{
+    border:1px solid var(--line);border-radius:999px;padding:8px 18px;
+    font-size:13px;font-weight:700;background:var(--pink-soft);color:#b0507a;
+  }
+  .share-row button:hover{background:#f9d3e0;}
+
+  /* ===== 响应式 ===== */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:minmax(0,1fr);gap:34px;}
+    .hero-visual{max-width:640px;}
+    .focus-grid{grid-template-columns:minmax(0,1fr);}
+    .video-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+    .rank-grid{grid-template-columns:minmax(0,1fr);}
+    .footer-grid{grid-template-columns:1fr 1fr;}
+    .explain-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+    .topic.featured{grid-template-columns:minmax(0,1fr);}
+    .topic.featured .topic-img{aspect-ratio:16/9;}
+    .nav-list{gap:16px;}
+    .search-box input{width:110px;}
+  }
+  @media (max-width:860px){
+    :root{--header-h:106px;}
+    .nav-toggle{display:grid;place-items:center;}
+    nav.main-nav{
+      position:absolute;left:0;right:0;top:100%;
+      background:#fff;border-bottom:1px solid var(--line);
+      box-shadow:0 18px 30px rgba(160,110,140,.16);
+      padding:8px 4vw 16px;display:none;
+    }
+    nav.main-nav.open{display:block;}
+    .nav-list{flex-direction:column;gap:0;}
+    .nav-list a{display:block;padding:11px 4px;border-bottom:1px dashed var(--line);font-size:15px;}
+    .header-inner{position:relative;flex-wrap:wrap;gap:12px;}
+    .header-tools{margin-left:auto;}
+    .search-box{display:none;}
+    .authors,.comments,.topic-grid{grid-template-columns:minmax(0,1fr);}
+    .news-grid{grid-template-columns:minmax(0,1fr);}
+    .cta{grid-template-columns:minmax(0,1fr);}
+    .notice-inner{font-size:12px;}
+    .notice-list{gap:18px;}
+  }
+  @media (max-width:640px){
+    .video-grid{grid-template-columns:minmax(0,1fr);}
+    .explain-grid{grid-template-columns:minmax(0,1fr);}
+    .hero-stats{grid-template-columns:minmax(0,1fr);}
+    .footer-grid{grid-template-columns:minmax(0,1fr);}
+    .trow{grid-template-columns:32px minmax(0,1fr);}
+    .trow .tmeta{grid-column:2;text-align:left;white-space:normal;}
+    .mini-card{grid-template-columns:minmax(0,1fr) 78px;}
+    .mini-card .thumb{width:78px;}
+    .section{padding:38px 0;}
+    .author{grid-template-columns:52px minmax(0,1fr);}
+    .avatar{width:52px;height:52px;font-size:18px;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- ===== S1 公告条 + 页头（吸顶） ===== -->
+<div class="site-top">
+  <div class="notice">
+    <div class="wrap notice-inner">
+      <span class="notice-tag">官方发布</span>
+      <ul class="notice-list">
+        <li>「清晨薄光」清新影像企划第 12 期新增 8 组正片，支持高清下载</li>
+        <li>创作者招募报名通道开放中，截止 12 月 18 日</li>
+        <li>影像规范 3.2 版更新：补拍与二次调色流程说明上线</li>
+      </ul>
+    </div>
+  </div>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="返回首页">
+        <span class="brand-mark">二</span>
+        <span>
+          <span class="brand-name">拾光二次元</span>
+          <span class="brand-sub">SEIKO 2D STUDIO</span>
+        </span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航">☰</button>
+      <nav class="main-nav" id="mainNav" aria-label="主导航">
+        <ul class="nav-list">
+          <li><a href="#focus">焦点内容</a></li>
+          <li><a href="#explain">影像解析</a></li>
+          <li><a href="#videos">视频精选</a></li>
+          <li><a href="#topics">专题企划</a></li>
+          <li><a href="#authors">创作者</a></li>
+          <li><a href="#voices">用户口碑</a></li>
+          <li><a href="#faq">帮助中心</a></li>
+        </ul>
+      </nav>
+      <div class="header-tools">
+        <div class="search-box">
+          <input id="searchInput" type="text" placeholder="搜索清新影像、企划…" aria-label="站内搜索">
+          <button class="search-btn" id="searchBtn" type="button">搜索</button>
+        </div>
+      </div>
+    </div>
+  </header>
+</div>
+
+<main id="top">
+
+<!-- ===== S2 首屏：5:5 大幅图文 ===== -->
+<section class="hero" aria-labelledby="hero-title">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <span class="eyebrow"><span class="dot"></span>二次元清新影像官方网站 · 持续运营中</span>
+      <h1 class="hero-title" id="hero-title">二次元隐藏部位清新照片</h1>
+      <p class="hero-lead">用一个侧脸、一段袖口、一缕被风吹起的发梢，讲述角色最安静的那一面。这里是面向二次元影像创作者的官方视频品牌平台。</p>
+      <div class="hero-intro">
+        拾光二次元是专注二次元清新影像的原创内容品牌与视频平台，围绕“二次元隐藏部位清新照片”建立从拍摄、构图、调色到成片分发的完整内容生态。官网汇聚专业创作者、官方企划与正版高清素材，为企业与同好提供值得信赖的展示与交流空间。我们坚持品质与口碑并重，在垂直领域深耕多年，用真实、温暖的影像记录每一份对角色的喜欢。
+      </div>
+      <div class="hero-actions">
+        <button class="btn btn-primary" type="button" data-modal="submit">投稿入口</button>
+        <a class="btn btn-ghost" href="#videos">观看精选</a>
+        <button class="btn btn-ghost" type="button" data-modal="share">分享官网</button>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><b>4,860+</b><small>累计原创影像作品</small></div>
+        <div class="stat"><b>126.4 万</b><small>社区创作者关注量</small></div>
+        <div class="stat"><b>97.2%</b><small>用户口碑好评率</small></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-frame">
+        <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 600'%3E%3Cdefs%3E%3ClinearGradient id='sky' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23fde6ec'/%3E%3Cstop offset='1' stop-color='%23e6d9f7'/%3E%3C/linearGradient%3E%3ClinearGradient id='hair' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23b07fd6'/%3E%3Cstop offset='1' stop-color='%237a5aa8'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='600' fill='url(%23sky)'/%3E%3Ccircle cx='640' cy='120' r='70' fill='%23ffffff' opacity='0.55'/%3E%3Ccircle cx='140' cy='90' r='34' fill='%23ffffff' opacity='0.4'/%3E%3Cpath d='M0 470 Q200 400 400 470 T800 460 V600 H0Z' fill='%23f6c1d0' opacity='0.7'/%3E%3Cpath d='M0 520 Q240 460 460 520 T800 510 V600 H0Z' fill='%23cdb6ec' opacity='0.55'/%3E%3Cg transform='translate(300,150)'%3E%3Cpath d='M90 0 C160 0 200 55 200 130 L200 300 L-20 300 L-20 130 C-20 55 20 0 90 0Z' fill='url(%23hair)'/%3E%3Ccircle cx='90' cy='120' r='78' fill='%23ffffff' opacity='0.22'/%3E%3Cpath d='M20 96 Q90 40 160 96 Q150 30 90 22 Q30 30 20 96Z' fill='%23ffffff' opacity='0.55'/%3E%3Cellipse cx='60' cy='150' rx='13' ry='9' fill='%233a2b3f'/%3E%3Cellipse cx='122' cy='150' rx='13' ry='9' fill='%233a2b3f'/%3E%3Cellipse cx='60' cy='148' rx='5' ry='5' fill='%23ffffff'/%3E%3Cellipse cx='122' cy='148' rx='5' ry='5' fill='%23ffffff'/%3E%3Cpath d='M76 186 Q91 196 106 186' stroke='%23e0708f' stroke-width='5' fill='none' stroke-linecap='round'/%3E%3C/g%3E%3Cg opacity='0.9'%3E%3Ccircle cx='620' cy='330' r='8' fill='%23ffffff'/%3E%3Ccircle cx='660' cy='360' r='5' fill='%23ffffff'/%3E%3Ccircle cx='680' cy='300' r='6' fill='%23ffffff'/%3E%3Ccircle cx='180' cy='300' r='6' fill='%23ffffff'/%3E%3C/g%3E%3Cpath d='M540 240 l16 34 34-10 -20 30 26 22 -36-4 -12 34 -8-35 -36 6 26-24 -18-30 34 12z' fill='%23ffffff' opacity='0.75'/%3E%3C/svg%3E" alt="二次元隐藏部位清新照片首屏主视觉：薄光下的紫色长发侧脸与花瓣留白构图" width="800" height="600" loading="eager">
+      </div>
+      <div class="hero-badge"><i></i>本周新增 8 组正片素材</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== S3 焦点内容：一大 + 文字推荐 ===== -->
+<section class="section" id="focus" aria-labelledby="focus-title">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="focus-title">焦点推荐 · <em>清新影像</em>今日看</h2>
+      <p>由官方编辑与社区创作者共同选出的重点内容，聚焦二次元隐藏部位清新照片的构图与情绪表达。</p>
+      <a class="link-more" href="#videos">查看更多精品内容 →</a>
+    </div>
+
+    <div class="focus-grid">
+      <article class="focus-main">
+        <div class="cover">
+          <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 960 540'%3E%3Cdefs%3E%3ClinearGradient id='w' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23fff6f9'/%3E%3Cstop offset='1' stop-color='%23ead9f8'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='960' height='540' fill='url(%23w)'/%3E%3Crect x='0' y='380' width='960' height='160' fill='%23f6c1d0' opacity='0.6'/%3E%3Cg transform='translate(120,70)'%3E%3Cpath d='M0 400 L120 200 L240 400Z' fill='%23cdb6ec' opacity='0.55'/%3E%3Cpath d='M160 400 L300 160 L440 400Z' fill='%23e0708f' opacity='0.35'/%3E%3C/g%3E%3Ccircle cx='720' cy='180' r='90' fill='%23ffffff' opacity='0.7'/%3E%3Cpath d='M640 300 q40-70 80 0 q40 70 80 0' stroke='%23b07fd6' stroke-width='6' fill='none' stroke-linecap='round'/%3E%3Cg transform='translate(660,240)'%3E%3Cellipse cx='0' cy='0' rx='18' ry='8' fill='%23e0708f'/%3E%3Cellipse cx='44' cy='-16' rx='14' ry='6' fill='%23cdb6ec'/%3E%3Cellipse cx='22' cy='26' rx='10' ry='5' fill='%23b07fd6'/%3E%3C/g%3E%3Crect x='60' y='60' width='4' height='200' fill='%23e0708f' opacity='0.5'/%3E%3C/svg%3E" alt="焦点作品封面：米白与淡紫渐变的窗边留白构图，呈现袖口与光影细节" width="960" height="540" loading="lazy">
+          <span class="play-mark">▶ 4K 高清</span>
+          <div class="cover-mask"></div>
+          <div class="cover-title">袖口与光：只拍一截手腕的清新影像练习</div>
+        </div>
+        <div class="body">
+          <div class="tagrow">
+            <span>构图教学</span><span class="alt">隐藏部位</span><span>清新调色</span>
+          </div>
+          <p>本片用 7 分钟拆解“藏”的分寸：手腕、脚踝、领口与发尾这些隐藏部位，如何通过留白、浅景深和自然光的层次，让画面保持清新而不越界。作者使用 50mm 定焦与一块反光板完成全部机内拍摄，后期只做了轻量曲线与肤色还原，适合刚入门的二次元影像创作者照着手册逐条练习。</p>
+          <div class="meta-line">
+            <span>作者 <b>@薄光收集者</b></span><span>播放 <b>82.4 万</b></span><span>点赞 <b>21,760</b></span><span>收藏 <b>9,482</b></span>
+          </div>
+          <div class="actions">
+            <button class="act" type="button" data-like aria-pressed="false">♡ 点赞 <span class="num">21760</span></button>
+            <button class="act" type="button" data-fav aria-pressed="false">☆ 收藏</button>
+            <button class="act" type="button" data-modal="comment">写评论</button>
+            <button class="act" type="button" data-copy>复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <div class="focus-list">
+        <article class="mini-card">
+          <div>
+            <span class="chip">经验分享</span>
+            <h3>三步找到角色最上镜的侧脸角度</h3>
+            <p>从下颌线、耳后碎发到脖颈阴影，讲解二次元隐藏部位清新照片里最容易被忽略的三个细节。</p>
+            <div class="mini-meta"><span>@雾岛软糖</span><span>· 播放 36.2 万</span></div>
+          </div>
+          <div class="thumb">
+            <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 220'%3E%3Crect width='320' height='220' fill='%23fdeef2'/%3E%3Ccircle cx='90' cy='88' r='52' fill='%23f6c1d0'/%3E%3Cpath d='M60 170 q60-40 120 0' stroke='%23b07fd6' stroke-width='8' fill='none' stroke-linecap='round'/%3E%3Ccircle cx='230' cy='60' r='20' fill='%23cdb6ec' opacity='0.8'/%3E%3Ccircle cx='266' cy='110' r='10' fill='%23e0708f' opacity='0.7'/%3E%3C/svg%3E" alt="侧脸角度教学封面：粉色圆形侧脸剪影与紫色弧线示意" width="320" height="220" loading="lazy">
+          </div>
+        </article>
+        <article class="mini-card">
+          <div>
+            <span class="chip lilac">技术拆解</span>
+            <h3>浅景深下如何保住发丝与衣料纹理</h3>
+            <p>光圈开到 f/2.0 之后，二次元清新影像仍要看得到布料质感，这里有对焦与补光的实操参数。</p>
+            <div class="mini-meta"><span>@北纬四十二度</span><span>· 播放 28.9 万</span></div>
+          </div>
+          <div class="thumb">
+            <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 220'%3E%3Crect width='320' height='220' fill='%23f2ecfa'/%3E%3Cg stroke='%23b07fd6' stroke-width='4' fill='none' opacity='0.7'%3E%3Cpath d='M40 60 q40-30 80 0 t80 0 t80 0'/%3E%3Cpath d='M40 110 q40-30 80 0 t80 0 t80 0'/%3E%3Cpath d='M40 160 q40-30 80 0 t80 0 t80 0'/%3E%3C/g%3E%3Ccircle cx='160' cy='110' r='30' fill='%23f6c1d0'/%3E%3C/svg%3E" alt="浅景深纹理保留教程封面：紫色波形线条与粉色焦点圆" width="320" height="220" loading="lazy">
+          </div>
+        </article>
+        <article class="mini-card">
+          <div>
+            <span class="chip">人物访谈</span>
+            <h3>对话「薄光收集者」：我们为什么拍背影</h3>
+            <p>当角色只留下背影与耳边碎发，二次元隐藏部位清新照片里的情绪如何被观众读出来。</p>
+            <div class="mini-meta"><span>@官方编辑部</span><span>· 播放 19.5 万</span></div>
+          </div>
+          <div class="thumb">
+            <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 220'%3E%3Crect width='320' height='220' fill='%23eef4fa'/%3E%3Cpath d='M100 200 q60-120 120 0' fill='%23cdb6ec' opacity='0.7'/%3E%3Ccircle cx='160' cy='88' r='34' fill='%23e0708f'/%3E%3Cpath d='M126 84 q34-28 68 0' stroke='%23fff' stroke-width='6' fill='none' stroke-linecap='round'/%3E%3Ccircle cx='70' cy='60' r='12' fill='%23ffffff'/%3E%3Ccircle cx='256' cy='90' r='16' fill='%23ffffff'/%3E%3C/svg%3E" alt="创作者访谈封面：蓝紫背景中的红色人物剪影与圆点装饰" width="320" height="220" loading="lazy">
+          </div>
+        </article>
+        <article class="mini-card">
+          <div>
+            <span class="chip">在地文化</span>
+            <h3>老城区取景地图：六处安静的清新影像机位</h3>
+            <p>按二次元隐藏部位清新照片的取景逻辑，标出旧巷、石阶与二楼窗台的采光时段与机位高度。</p>
+            <div class="mini-meta"><span>@巷口观察员</span><span>· 播放 15.1 万</span></div>
+          </div>
+          <div class="thumb">
+            <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 220'%3E%3Crect width='320' height='220' fill='%23f2f9f4'/%3E%3Cpath d='M0 170 L60 90 L120 170Z' fill='%236ec7a5' opacity='0.6'/%3E%3Cpath d='M100 170 L170 60 L240 170Z' fill='%23b07fd6' opacity='0.45'/%3E%3Crect x='200' y='120' width='90' height='50' fill='%23f6c1d0'/%3E%3Ccircle cx='60' cy='50' r='16' fill='%23ffffff'/%3E%3C/svg%3E" alt="老城区取景地图封面：绿色与紫色屋顶剪影及粉色低矮建筑" width="320" height="220" loading="lazy">
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== M15 关键词解析长文 ===== -->
+<section class="section" id="explain" aria-labelledby="explain-title">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="explain-title">深度解析 · <em>二次元隐藏部位清新照片</em>的创作边界</h2>
+      <p>从概念、拍摄到内容生态，一套面向创作者与企业合作方的完整说明，也是本站精品内容的方法论底座。</p>
+    </div>
+    <div class="explain">
+      <h3>一、什么是二次元隐藏部位清新照片</h3>
+      <p>在二次元影像创作语境里，“隐藏部位”并不是某种越界的暗示，而是指角色在完整造型中往往被衣料、发型或姿态遮蔽的局部——耳后的一小片皮肤、手腕内侧、脚踝、锁骨下方、指尖、后颈的发尾。这些部位本身信息量很低，却因为“被看见”的稀缺感，产生了安静而克制的美感。摄影者要做的事情，是把镜头从正面对脸部的直接凝视移开，落到这些细节上，再用清新的光线与色彩，让画面保持干净、明亮、无压力。</p>
+      <p>“清新照片”四个字提供了另一重约束：高调曝光、低饱和、偏冷或偏粉的色调、干净背景、少量道具、自然光优先。它排斥浓重滤镜和过度锐化，强调皮肤与布料的真实质感。因此，二次元隐藏部位清新照片可以理解为一种以局部细节为叙事主体、以清新为视觉语言的二次元人像摄影分支。它既服务角色展示，也服务情绪表达，适合做成系列作品，在社区中持续更新。</p>
+      <h3>二、拍摄与调色的具体方法</h3>
+      <p>拍摄层面，先解决“藏”的比例。一般建议隐藏部位占画面面积的三分之一到二分之一，其余留给背景与留白；机位可以略微低一些，让衣料褶皱和光线走向形成引导线。镜头选择上，50mm 到 85mm 的定焦更容易在保持细节的同时柔化背景；光圈不必一味开大，f/2.0 至 f/2.8 往往能在虚化与纹理之间取得平衡。光线优先选上午九点前的窗边侧光或阴天散射光，避免正午硬光在皮肤上留下过重的阴影。</p>
+      <p>调色层面，建议分三步走：第一步做白平衡与曝光校准，把高光压在不过曝的区间；第二步做肤色还原，二次元妆容常带粉调，需要通过色相偏移把皮肤拉回自然；第三步再叠加整体氛围，比如在阴影里加一点淡紫、在高光里加一点米白。布料纹理和发丝边缘是判断调色是否过度的关键，一旦细节被磨平，清新感就会变成塑料感。官方影像规范建议导出 4K 母版与 1080p 分发版两套文件，方便平台高清展示与二次剪辑。</p>
+      <h3>三、创作伦理与内容规范</h3>
+      <p>二次元隐藏部位清新照片最需要被反复强调的是边界意识。所有涉及真人的拍摄都必须取得明确授权，未成年人出镜需监护人书面同意；作品不得以暗示性构图、低机位仰拍或刻意暴露来制造噱头。本站内容审核采用“双人复核 + 关键词抽检”的方式，对构图、文案、标签三个维度分别打分，任何一项越界即退回修改。我们相信，品质与口碑来自长期的自律，这也是平台能够持续运营、成为用户首选影像社区的基础。</p>
+      <p>同时，原创与正版是内容生态的底线。搬运、二次加工他人作品、使用未授权素材都会被限制展示。创作者在官网上传作品时，应同时提交拍摄说明与授权凭证，审核通过后作品会获得原创标识，并进入精品内容池参与官方企划推荐。对品牌与企业合作方而言，这套流程意味着可预期的合规性与稳定的内容供给。</p>
+      <div class="explain-grid">
+        <div><b>取景比例</b>隐藏部位占画面 1/3 至 1/2，其余留给留白与光影。</div>
+        <div><b>光线优先</b>窗边侧光与阴天散射光，回避正午硬光造成的重阴影。</div>
+        <div><b>调色三步</b>校准曝光、还原肤色、再叠加淡紫与米白氛围。</div>
+        <div><b>导出规格</b>4K 母版 + 1080p 分发版，满足高清与二次剪辑。</div>
+        <div><b>审核机制</b>双人复核与关键词抽检，构图、文案、标签三维评分。</div>
+        <div><b>版权要求</b>原创标识、拍摄说明与授权凭证缺一不可。</div>
+      </div>
+      <h3>四、从单张照片到内容生态</h3>
+      <p>一张好照片只是起点。我们把二次元隐藏部位清新照片拆成可复用的内容单元：单张正片、系列组图、拍摄花絮、参数拆解、创作者访谈、专题企划。每个单元都有对应的标签体系与推荐位，让新作品能在社区中被检索、被收藏、被讨论。官网同时提供创作灵感工具，输入角色设定与场景，即可得到构图建议与标题草稿，降低新人的起步门槛。</p>
+      <p>对企业与品牌来说，这套生态提供了清晰的合作接口：联合企划、器材试用、线下拍摄活动、官方比赛报名。过去一年，我们与影像器材、服装造型、城市文旅等领域的伙伴完成了多次联名，均以“清新、克制、真实”为共同基调。影响力不是靠一次曝光堆出来的，而是靠一篇篇可被反复观看的精品内容积累。我们愿意把这份耐心继续做下去，也欢迎更多创作者在官网上传作品，加入这场长期的、温暖的影像记录。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== S3/M3 视频精选 三列卡片 ===== -->
+<section class="section" id="videos" aria-labelledby="videos-title">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="videos-title">视频精选 · <em>本周高清</em>上新</h2>
+      <p>六条不同方向的原创影像内容，覆盖教程、测评、城市探索与创作幕后，全部支持收藏与评论。</p>
+      <a class="link-more" href="#topics">进入企划专题 →</a>
+    </div>
+    <div class="video-grid">
+
+      <article class="vcard">
+        <div class="cover">
+          <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 270'%3E%3Crect width='480' height='270' fill='%23fdeef2'/%3E%3Cpath d='M0 210 Q120 160 240 210 T480 200 V270 H0Z' fill='%23f6c1d0'/%3E%3Ccircle cx='360' cy='80' r='46' fill='%23ffffff' opacity='0.8'/%3E%3Cpath d='M150 190 q20-90 60-90 q40 0 60 90' fill='%23cdb6ec' opacity='0.8'/%3E%3Ccircle cx='210' cy='86' r='26' fill='%23ffffff' opacity='0.8'/%3E%3Cpath d='M60 70 l14 28 30-8 -18 26 22 20 -32-4 -10 30 -8-30 -30 6 22-22 -16-26 30 10z' fill='%23e0708f' opacity='0.6'/%3E%3C/svg%3E" alt="窗边自然光教程封面：粉色底色中窗形光斑与紫色人物轮廓" width="480" height="270" loading="lazy">
+          <span class="play-mark">教程干货</span>
+        </div>
+        <div class="body">
+          <h3>窗边自然光：三种清新打光方案</h3>
+          <p>不用灯也能拍出通透感，讲解纱帘柔光、白墙反补与阴天散射的差别与适用场景。</p>
+          <div class="tagrow"><span>自然光</span><span class="alt">入门</span></div>
+          <div class="vmeta"><span>@薄光收集者</span><span>播放 42.6 万</span><span>点赞 11,208</span></div>
+          <div class="actions">
+            <button class="act" type="button" data-like aria-pressed="false">♡ <span class="num">11208</span></button>
+            <button class="act" type="button" data-fav aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="vcard">
+        <div class="cover">
+          <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 270'%3E%3Crect width='480' height='270' fill='%23f2ecfa'/%3E%3Cg fill='none' stroke='%23b07fd6' stroke-width='5' opacity='0.7'%3E%3Crect x='60' y='60' width='120' height='150' rx='10'/%3E%3Crect x='300' y='40' width='120' height='190' rx='10'/%3E%3C/g%3E%3Ccircle cx='240' cy='135' r='36' fill='%23f6c1d0'/%3E%3Cpath d='M215 135 h50 M240 110 v50' stroke='%23e0708f' stroke-width='6'/%3E%3C/svg%3E" alt="器材横评封面：紫色边框两台相机与粉色加号图标" width="480" height="270" loading="lazy">
+          <span class="play-mark">深度测评</span>
+        </div>
+        <div class="body">
+          <h3>三款定焦镜头横评：谁更适合细节人像</h3>
+          <p>同机位同光线对比 50mm、85mm 与 105mm，重点看边缘锐度、虚化形状与色散表现。</p>
+          <div class="tagrow"><span>器材</span><span class="alt">横评</span></div>
+          <div class="vmeta"><span>@北纬四十二度</span><span>播放 27.3 万</span><span>点赞 8,640</span></div>
+          <div class="actions">
+            <button class="act" type="button" data-like aria-pressed="false">♡ <span class="num">8640</span></button>
+            <button class="act" type="button" data-fav aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="vcard">
+        <div class="cover">
+          <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 270'%3E%3Crect width='480' height='270' fill='%23eef7f1'/%3E%3Cpath d='M0 200 L90 90 L180 200Z' fill='%236ec7a5' opacity='0.55'/%3E%3Cpath d='M140 200 L240 60 L340 200Z' fill='%23b07fd6' opacity='0.4'/%3E%3Crect x='330' y='130' width='120' height='70' fill='%23f6c1d0'/%3E%3Ccircle cx='70' cy='60' r='18' fill='%23ffffff'/%3E%3C/svg%3E" alt="城市探索封面：绿紫屋顶与粉色建筑构成街区剪影" width="480" height="270" loading="lazy">
+          <span class="play-mark">城市探索</span>
+        </div>
+        <div class="body">
+          <h3>旧巷取景记：寻找被光切开的角落</h3>
+          <p>沿着老城区步行四小时，记录六个适合拍隐藏部位细节的机位，附带每个时段的光线走向。</p>
+          <div class="tagrow"><span>在地文化</span><span class="alt">取景</span></div>
+          <div class="vmeta"><span>@巷口观察员</span><span>播放 21.8 万</span><span>点赞 6,932</span></div>
+          <div class="actions">
+            <button class="act" type="button" data-like aria-pressed="false">♡ <span class="num">6932</span></button>
+            <button class="act" type="button" data-fav aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="vcard">
+        <div class="cover">
+          <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 270'%3E%3Crect width='480' height='270' fill='%23fff6f0'/%3E%3Cpath d='M40 220 q60-110 130-40 t150-70 t120 110' fill='none' stroke='%23e0708f' stroke-width='8' opacity='0.6'/%3E%3Ccircle cx='130' cy='120' r='26' fill='%23f6c1d0'/%3E%3Ccircle cx='300' cy='90' r='18' fill='%23cdb6ec'/%3E%3Crect x='340' y='150' width='100' height='70' rx='10' fill='%23f2ecfa'/%3E%3C/svg%3E" alt="调色流程封面：橙粉曲线与圆形色块组成的后期界面示意" width="480" height="270" loading="lazy">
+          <span class="play-mark">创作幕后</span>
+        </div>
+        <div class="body">
+          <h3>从原片到成片：一次调色全程录屏</h3>
+          <p>不做跳剪，完整展示曲线、色彩平衡与局部提亮的十六个步骤，附带导出参数与压缩建议。</p>
+          <div class="tagrow"><span>后期</span><span class="alt">调色</span></div>
+          <div class="vmeta"><span>@雾岛软糖</span><span>播放 18.4 万</span><span>点赞 5,870</span></div>
+          <div class="actions">
+            <button class="act" type="button" data-like aria-pressed="false">♡ <span class="num">5870</span></button>
+            <button class="act" type="button" data-fav aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="vcard">
+        <div class="cover">
+          <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 270'%3E%3Crect width='480' height='270' fill='%23f4f0fb'/%3E%3Ccircle cx='160' cy='135' r='62' fill='%23cdb6ec' opacity='0.7'/%3E%3Ccircle cx='300' cy='110' r='38' fill='%23f6c1d0'/%3E%3Cpath d='M230 190 q70-30 140 0' stroke='%23e0708f' stroke-width='7' fill='none' stroke-linecap='round'/%3E%3Ccircle cx='100' cy='70' r='12' fill='%23ffffff'/%3E%3Ccircle cx='400' cy='190' r='16' fill='%23ffffff'/%3E%3C/svg%3E" alt="人物访谈封面：紫粉双圆头像与弧线连接构成对话意象" width="480" height="270" loading="lazy">
+          <span class="play-mark">人物访谈</span>
+        </div>
+        <div class="body">
+          <h3>访谈：一位造型师眼中的“藏”与“露”</h3>
+          <p>从服装剪裁与布料选择出发，聊二次元隐藏部位清新照片里造型如何配合镜头语言。</p>
+          <div class="tagrow"><span>造型</span><span class="alt">访谈</span></div>
+          <div class="vmeta"><span>@官方编辑部</span><span>播放 14.7 万</span><span>点赞 4,608</span></div>
+          <div class="actions">
+            <button class="act" type="button" data-like aria-pressed="false">♡ <span class="num">4608</span></button>
+            <button class="act" type="button" data-fav aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="vcard">
+        <div class="cover">
+          <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 270'%3E%3Crect width='480' height='270' fill='%23fdf3f6'/%3E%3Cg fill='%23f6c1d0'%3E%3Ccircle cx='90' cy='80' r='22'/%3E%3Ccircle cx='150' cy='160' r='14'/%3E%3Ccircle cx='390' cy='90' r='26'/%3E%3C/g%3E%3Cpath d='M200 220 q60-140 120-40' stroke='%23b07fd6' stroke-width='8' fill='none' stroke-linecap='round'/%3E%3Ccircle cx='300' cy='80' r='16' fill='%23ffffff'/%3E%3C/svg%3E" alt="拍摄花絮封面：粉色圆点与紫色曲线构成的轻盈构图" width="480" height="270" loading="lazy">
+          <span class="play-mark">日常记录</span>
+        </div>
+        <div class="body">
+          <h3>一次外拍的十二小时：从集合到收工</h3>
+          <p>记录团队如何在天气突变的情况下重排计划，最终拍出三组满意的清新细节作品。</p>
+          <div class="tagrow"><span>花絮</span><span class="alt">团队</span></div>
+          <div class="vmeta"><span>@海边放映机</span><span>播放 12.9 万</span><span>点赞 3,942</span></div>
+          <div class="actions">
+            <button class="act" type="button" data-like aria-pressed="false">♡ <span class="num">3942</span></button>
+            <button class="act" type="button" data-fav aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== M3 文字视频列表（主题：实用技巧与生活方式） ===== -->
+<section class="section" aria-labelledby="list-title">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="list-title">清单 · <em>十分钟</em>能学会的技巧</h2>
+      <p>适合碎片时间观看的短内容，每一条都对应一个可以直接照做的动作。</p>
+    </div>
+    <div class="textlist">
+      <div class="trow">
+        <span class="no">01</span>
+        <div>
+          <h3>发尾与后颈：最容易出片的两个细节位</h3>
+          <p>讲解如何用一缕碎发制造层次，以及后颈留白在清新照片里的比例控制。</p>
+        </div>
+        <div class="tmeta">@薄光收集者<br>播放 9.8 万</div>
+      </div>
+      <div class="trow">
+        <span class="no">02</span>
+        <div>
+          <h3>白平衡偏移：让皮肤更干净的三个数值</h3>
+          <p>在相机内直接完成肤色微调，减少后期反复拉扯带来的细节损失。</p>
+        </div>
+        <div class="tmeta">@北纬四十二度<br>播放 8.2 万</div>
+      </div>
+      <div class="trow">
+        <span class="no">03</span>
+        <div>
+          <h3>道具减法：从十件到三件的桌面整理</h3>
+          <p>纱、纸、木、玻璃的材质搭配原则，让背景安静但不单调。</p>
+        </div>
+        <div class="tmeta">@雾岛软糖<br>播放 7.6 万</div>
+      </div>
+      <div class="trow">
+        <span class="no">04</span>
+        <div>
+          <h3>拍前沟通清单：与妆造对齐的八个问题</h3>
+          <p>把风格参考、镜头清单和授权文件提前确认，拍摄当天少返工。</p>
+        </div>
+        <div class="tmeta">@官方编辑部<br>播放 6.4 万</div>
+      </div>
+      <div class="trow">
+        <span class="no">05</span>
+        <div>
+          <h3>一张图的标题怎么写：六个可直接套用的结构</h3>
+          <p>从细节描述到情绪钩子，标题与封面配合，提升点击与完播。</p>
+        </div>
+        <div class="tmeta">@巷口观察员<br>播放 5.9 万</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== M4 专题/企划 ===== -->
+<section class="section" id="topics" aria-labelledby="topics-title">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="topics-title">专题企划 · <em>官方发布</em>进行中</h2>
+      <p>由官方发起、社区共创的长期影像企划，每一个专题都有明确的主题、更新节奏与内容清单。</p>
+    </div>
+    <div class="topic-grid">
+
+      <article class="topic featured">
+        <div class="topic-img">
+          <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 560 520'%3E%3Crect width='560' height='520' fill='%23fdeef2'/%3E%3Ccircle cx='280' cy='220' r='130' fill='%23f6c1d0' opacity='0.75'/%3E%3Cpath d='M0 420 Q140 340 280 420 T560 400 V520 H0Z' fill='%23cdb6ec' opacity='0.6'/%3E%3Cg fill='%23ffffff' opacity='0.85'%3E%3Ccircle cx='120' cy='120' r='18'/%3E%3Ccircle cx='440' cy='90' r='26'/%3E%3Ccircle cx='470' cy='300' r='12'/%3E%3C/g%3E%3Cpath d='M240 300 q40-90 80 0' stroke='%23e0708f' stroke-width='9' fill='none' stroke-linecap='round'/%3E%3C/svg%3E" alt="清晨薄光企划专题图：粉色圆形光晕与紫粉色地平线" width="560" height="520" loading="lazy">
+        </div>
+        <div class="topic-body">
+          <div class="topic-head">
+            <h3>清晨薄光计划</h3>
+            <span class="status">更新中 · 第 12 期</span>
+          </div>
+          <p>以“早晨九点前的自然光”为共同条件，征集二次元隐藏部位清新照片。所有投稿必须使用自然光完成，禁止闪光灯与强补光，鼓励记录拍摄时间与机位。</p>
+          <ul>
+            <li>第 12 期主题：窗边的呼吸感，投稿截止 12 月 18 日</li>
+            <li>第 11 期回顾：纱帘柔光下的十二组手部细节</li>
+            <li>第 10 期回顾：阴天散射光与低饱和肤色的处理</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="topic">
+        <div class="topic-head">
+          <h3>一枚扣子的距离</h3>
+          <span class="status">更新中 · 第 5 期</span>
+        </div>
+        <p>聚焦衣料与皮肤交界处的一厘米，讨论领口、袖口、衣摆这些临界位置的构图取舍与克制表达。</p>
+        <ul>
+          <li>领口留白：三种不越界的取景高度</li>
+          <li>袖口褶皱：如何用布料走向引导视线</li>
+          <li>衣摆与风：动态抓拍的快门与连拍设置</li>
+        </ul>
+      </article>
+
+      <article class="topic">
+        <div class="topic-head">
+          <h3>城市里的清新角落</h3>
+          <span class="status wait">招募中 · 报名进行</span>
+        </div>
+        <p>联合城市文旅伙伴，在旧街区、书店、车站与植物园中寻找适合细节人像的公共空间，并标注拍摄礼仪与时段。</p>
+        <ul>
+          <li>报名要求：提交两组同场景作品与取景说明</li>
+          <li>合作权益：入选作品进入官网专题首页展示</li>
+          <li>拍摄规范：不影响行人、不占用消防通道</li>
+        </ul>
+      </article>
+
+      <article class="topic">
+        <div class="topic-head">
+          <h3>新人与第一组正片</h3>
+          <span class="status">长期开放</span>
+        </div>
+        <p>面向首次尝试二次元隐藏部位清新照片的创作者，提供模板化的拍摄清单、审核指引与编辑点评。</p>
+        <ul>
+          <li>提交一份拍摄计划即可获得编辑书面建议</li>
+          <li>通过审核的新人作品进入“新人榜”推荐位</li>
+          <li>每月评选三组作品，获得官方器材试用机会</li>
+        </ul>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== M5 创作者矩阵 双列简介 ===== -->
+<section class="section" id="authors" aria-labelledby="authors-title">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="authors-title">创作者名录 · <em>值得信赖</em>的影像作者</h2>
+      <p>他们长期在官网持续更新，用稳定的品质与口碑，构成这个社区最真实的部分。</p>
+    </div>
+    <div class="authors">
+
+      <article class="author">
+        <span class="avatar" style="background:linear-gradient(135deg,#e0708f,#f6c1d0)">薄</span>
+        <div>
+          <h3>薄光收集者 <span class="field">自然光人像</span></h3>
+          <div class="nums"><span>作品 218</span><span>粉丝 24.6 万</span></div>
+          <p>专注窗边自然光与细节人像，习惯在清晨九点前完成拍摄。作品以低饱和、高调曝光为主，强调皮肤与布料的真实质感。长期更新拍摄手册，是社区里最受欢迎的入门引路人之一。</p>
+          <div class="actions"><button class="act" type="button" data-author="薄光收集者">查看档案</button></div>
+        </div>
+      </article>
+
+      <article class="author">
+        <span class="avatar" style="background:linear-gradient(135deg,#b07fd6,#cdb6ec)">北</span>
+        <div>
+          <h3>北纬四十二度 <span class="field">器材测评</span></h3>
+          <div class="nums"><span>作品 164</span><span>粉丝 19.2 万</span></div>
+          <p>器材党出身的技术派创作者，擅长把枯燥参数讲成可执行的拍摄方案。横评内容坚持同机位、同光线对比，结论克制，不做夸张推荐，被不少同行当作选镜参考。</p>
+          <div class="actions"><button class="act" type="button" data-author="北纬四十二度">查看档案</button></div>
+        </div>
+      </article>
+
+      <article class="author">
+        <span class="avatar" style="background:linear-gradient(135deg,#6ec7a5,#a8e0c2)">雾</span>
+        <div>
+          <h3>雾岛软糖 <span class="field">后期调色</span></h3>
+          <div class="nums"><span>作品 143</span><span>粉丝 16.8 万</span></div>
+          <p>调色与后期方向的创作者，主张“能机内解决的绝不交给后期”。她的录屏教程完整不跳剪，把十六个步骤一次讲透，适合想要系统性建立调色流程的进阶拍摄者。</p>
+          <div class="actions"><button class="act" type="button" data-author="雾岛软糖">查看档案</button></div>
+        </div>
+      </article>
+
+      <article class="author">
+        <span class="avatar" style="background:linear-gradient(135deg,#d99a5f,#f3c99a)">巷</span>
+        <div>
+          <h3>巷口观察员 <span class="field">城市探索</span></h3>
+          <div class="nums"><span>作品 96</span><span>粉丝 11.5 万</span></div>
+          <p>用脚步丈量城市的取景者，擅长在旧街巷里找到安静的光。每期都会标注机位、时段与拍摄礼仪，合作过多次城市文旅企划，内容兼具实用性与在地文化气息。</p>
+          <div class="actions"><button class="act" type="button" data-author="巷口观察员">查看档案</button></div>
+        </div>
+      </article>
+
+      <article class="author">
+        <span class="avatar" style="background:linear-gradient(135deg,#5f8fd9,#a8c4f3)">海</span>
+        <div>
+          <h3>海边放映机 <span class="field">团队记录</span></h3>
+          <div class="nums"><span>作品 88</span><span>粉丝 9.4 万</span></div>
+          <p>专注幕后记录与团队花絮，把一次外拍的十二小时压缩成十几分钟的真实过程。内容不修饰失误，也不夸大成果，让观众看到一张清新照片背后完整的协作链条。</p>
+          <div class="actions"><button class="act" type="button" data-author="海边放映机">查看档案</button></div>
+        </div>
+      </article>
+
+      <article class="author">
+        <span class="avatar" style="background:linear-gradient(135deg,#8d6bc0,#c7a8ee)">编</span>
+        <div>
+          <h3>官方编辑部 <span class="field">访谈与规范</span></h3>
+          <div class="nums"><span>作品 312</span><span>粉丝 32.7 万</span></div>
+          <p>由品牌内容团队运营的官方账号，负责人物访谈、影像规范解读与专题企划发布。所有内容经双人复核后上线，是社区了解审核边界与官方活动最直接的窗口。</p>
+          <div class="actions"><button class="act" type="button" data-author="官方编辑部">查看档案</button></div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== M14 数据榜单 + M8 评价 + M12 FAQ 组合：S6 ===== -->
+<section class="section" id="voices" aria-labelledby="voices-title">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="voices-title">口碑与榜单 · <em>用户首选</em>的清新影像社区</h2>
+      <p>数据来自官网内容后台与社区问卷，每周更新一次，是判断内容品质与社区活跃度的直观参考。</p>
+    </div>
+
+    <div class="rank-grid" style="margin-bottom:32px;">
+      <div class="rank">
+        <h3><i></i>热度榜</h3>
+        <ul>
+          <li><b>1</b>袖口与光：只拍一截手腕<span>82.4 万</span></li>
+          <li><b>2</b>窗边自然光三种打光方案<span>42.6 万</span></li>
+          <li><b>3</b>三步找到最上镜的侧脸角度<span>36.2 万</span></li>
+          <li><b>4</b>三款定焦镜头横评<span>27.3 万</span></li>
+          <li><b>5</b>旧巷取景记<span>21.8 万</span></li>
+        </ul>
+      </div>
+      <div class="rank">
+        <h3><i></i>新人榜</h3>
+        <ul>
+          <li><b>1</b>林间半寸光 · 首组正片<span>新人 +38%</span></li>
+          <li><b>2</b>白石与纱 · 手腕练习<span>新人 +26%</span></li>
+          <li><b>3</b>午后三点钟 · 后颈留白<span>新人 +21%</span></li>
+          <li><b>4</b>纸风车 · 桌面细节<span>新人 +17%</span></li>
+          <li><b>5</b>灰蓝天气 · 阴天散射光<span>新人 +12%</span></li>
+        </ul>
+      </div>
+      <div class="rank">
+        <h3><i></i>口碑榜</h3>
+        <ul>
+          <li><b>1</b>官方影像规范 3.2 版<span>好评 98%</span></li>
+          <li><b>2</b>新人与第一组正片企划<span>好评 97%</span></li>
+          <li><b>3</b>清晨薄光计划<span>好评 96%</span></li>
+          <li><b>4</b>拍前沟通清单<span>好评 95%</span></li>
+          <li><b>5</b>调色全程录屏<span>好评 94%</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="comments">
+      <article class="comment">
+        <div class="who"><span class="dot" style="background:#e0708f">林</span><b>林间半寸光<small>入行 7 个月的新人创作者</small></b></div>
+        <p>照着官网的拍前沟通清单准备，第一次拍摄就几乎没返工。以前最怕拍袖口和手腕这些细节，现在知道先定比例再动机位，效率高了很多。</p>
+        <div class="score">★★★★★</div>
+      </article>
+      <article class="comment">
+        <div class="who"><span class="dot" style="background:#b07fd6">阿</span><b>阿舒的小暗房<small>后期爱好者</small></b></div>
+        <p>调色录屏是我在官网反复看最多的一条，不跳剪这点真的太重要了。颜色没被磨平，发丝边缘保住了，清新感才站得住。</p>
+        <div class="score">★★★★★</div>
+      </article>
+      <article class="comment">
+        <div class="who"><span class="dot" style="background:#6ec7a5">叶</span><b>叶子不熬夜<small>社区活跃用户</small></b></div>
+        <p>喜欢这里的原因很简单：规则写得清楚，审核有尺度，评论区也不太吵。作为普通观众，看清新影像就是想安静一会儿。</p>
+        <div class="score">★★★★☆</div>
+      </article>
+      <article class="comment">
+        <div class="who"><span class="dot" style="background:#d99a5f">陈</span><b>陈师傅在拍片<small>商业摄影从业 9 年</small></b></div>
+        <p>器材横评的结论很克制，没有硬推，这点在现在的环境里挺难得。同机位对比看得很舒服，直接帮我们团队省了一次试用成本。</p>
+        <div class="score">★★★★★</div>
+      </article>
+      <article class="comment">
+        <div class="who"><span class="dot" style="background:#5f8fd9">慢</span><b>慢慢走的小方<small>城市探索爱好者</small></b></div>
+        <p>旧巷取景记那期我按图去了三个机位，标注的时段很准。唯一的小建议是希望再补一下阴天方案，冬天光实在不太够。</p>
+        <div class="score">★★★★☆</div>
+      </article>
+      <article class="comment">
+        <div class="who"><span class="dot" style="background:#8d6bc0">合</span><b>合拍工作室<small>企业合作方</small></b></div>
+        <p>我们与官网合作过一次联合企划，流程文件齐全，授权与审核都比预期严谨。作为品牌方，最看重的是内容合规和长期稳定的输出节奏。</p>
+        <div class="score">★★★★★</div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== S7 辅助区：FAQ + 品牌动态 + 合作 ===== -->
+<section class="section" id="faq" aria-labelledby="faq-title">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="faq-title">帮助中心 · <em>官方答疑</em></h2>
+      <p>关于投稿、审核、授权与合作的常见问题，点击标题即可展开查看。</p>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>什么样的作品才算二次元隐藏部位清新照片？</summary>
+        <p>以角色的局部细节（如手腕、耳后、后颈、脚踝、指尖）为叙事主体，采用清新明亮的光线与色调，构图克制、背景干净。作品应以展示造型细节与情绪为主，不得以暗示性构图制造噱头。</p>
+      </details>
+      <details>
+        <summary>投稿需要准备哪些材料？</summary>
+        <p>需要准备成片（4K 母版与 1080p 分发版）、拍摄说明（机位、光线、调色思路）、肖像与场地授权凭证。涉及真人出镜的作品，未成年人需提供监护人书面同意。</p>
+      </details>
+      <details>
+        <summary>审核一般需要多久？会经过哪些环节？</summary>
+        <p>常规审核在三个工作日内完成。流程为初审、双人复核、关键词抽检三个环节，分别从构图、文案、标签三个维度评分，任一维度越界即退回修改，并附具体意见。</p>
+      </details>
+      <details>
+        <summary>作品被退回后可以再次提交吗？</summary>
+        <p>可以。修改后重新提交即可，原审核意见会保留在后台，方便对照。同一作品连续三次未通过，需要与编辑沟通后再提交。</p>
+      </details>
+      <details>
+        <summary>企业或品牌如何参与官方企划？</summary>
+        <p>可通过官网的投稿入口提交合作意向，注明合作类型（联名企划、器材试用、线下活动、比赛赞助）。我们会在五个工作日内回复，并提供完整的合作说明与排期建议。</p>
+      </details>
+      <details>
+        <summary>官网的图片素材可以下载转载吗？</summary>
+        <p>站内作品版权归创作者所有，标注“官方发布”的素材可在注明来源的前提下用于非商业分享；商业用途需取得书面授权。所有下载均提供正版授权链路记录。</p>
+      </details>
+      <details>
+        <summary>如何参与比赛与报名？</summary>
+        <p>官网会提前发布比赛主题、评审维度与截止时间。在专题页点击报名，填写创作者档案并上传一组同主题作品即可，报名与上传均在站内完成。</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="news-title">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="news-title">企业动态 · <em>持续运营</em>中</h2>
+      <p>品牌资讯、内容更新与规范修订记录，公开透明地同步给创作者与合作方。</p>
+    </div>
+    <div class="news-grid">
+      <article class="news">
+        <time datetime="2026-11-20">2026-11-20</time>
+        <h3>影像规范 3.2 版发布</h3>
+        <p>新增补拍与二次调色的流程说明，明确 4K 母版导出参数，并补充未成年人出镜的授权模板。</p>
+      </article>
+      <article class="news">
+        <time datetime="2026-11-12">2026-11-12</time>
+        <h3>清晨薄光计划第 12 期启动</h3>
+        <p>本期主题为“窗边的呼吸感”，投稿截止 12 月 18 日，入选作品将进入官网专题首页展示。</p>
+      </article>
+      <article class="news">
+        <time datetime="2026-10-30">2026-10-30</time>
+        <h3>与城市文旅伙伴达成联合企划</h3>
+        <p>双方将围绕旧街区取景与拍摄礼仪展开合作，预计推出六期城市清新影像内容与一份公共空间取景指南。</p>
+      </article>
+    </div>
+
+    <div style="margin-top:30px;">
+      <div class="section-head" style="margin-bottom:16px;">
+        <h2 style="font-size:20px;">合作伙伴</h2>
+        <p>来自影像器材、服装造型与城市文旅领域的长期伙伴。</p>
+      </div>
+      <div class="partners">
+        <span class="partner">光学器材实验室</span>
+        <span class="partner">布料与造型工坊</span>
+        <span class="partner">城市文旅计划</span>
+        <span class="partner">青年影像联盟</span>
+        <span class="partner">创作者成长基金</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== M13 投稿 / 订阅 CTA ===== -->
+<section class="section" aria-labelledby="cta-title">
+  <div class="wrap">
+    <div class="cta">
+      <div>
+        <h2 id="cta-title">把你的清新影像，留在官网</h2>
+        <p>提交作品即可获得编辑书面建议，通过审核后进入精品内容池，参与官方企划推荐。也欢迎订阅更新，每月收到一期企划与规范要点。</p>
+      </div>
+      <form id="subForm" novalidate>
+        <input type="text" id="subMail" placeholder="填写邮箱或创作者昵称" aria-label="订阅邮箱或昵称">
+        <button class="btn btn-primary" type="submit">订阅更新</button>
+        <button class="btn btn-ghost" type="button" data-modal="submit">我要投稿</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ===== S8 页脚 ===== -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <span class="brand-mark">二</span>
+          <div>
+            <div class="brand-name" style="color:#fff;">拾光二次元</div>
+            <div class="brand-sub" style="color:#a99bb0;">SEIKO 2D STUDIO</div>
+          </div>
+        </div>
+        <p class="footer-desc">拾光二次元官方网站，专注二次元隐藏部位清新照片的原创影像品牌与视频内容平台。我们深耕垂直领域，以匠心与创新搭建高品质内容生态，为创作者与企业提供值得信赖的展示空间。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#focus">焦点内容</a></li>
+          <li><a href="#explain">影像解析</a></li>
+          <li><a href="#videos">视频精选</a></li>
+          <li><a href="#topics">专题企划</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>社区服务</h4>
+        <ul>
+          <li><a href="#authors">创作者名录</a></li>
+          <li><a href="#voices">口碑榜单</a></li>
+          <li><a href="#faq">帮助中心</a></li>
+          <li><a href="#top" data-modal="submit">投稿入口</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于品牌</h4>
+        <ul>
+          <li><a href="#faq">内容规范</a></li>
+          <li><a href="#faq">合作方式</a></li>
+          <li><a href="#top" data-modal="share">分享官网</a></li>
+          <li><a href="#top" data-modal="feedback">意见反馈</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 拾光二次元 版权所有 · 官方发布 · 持续运营中</span>
+      <span>内容授权与合规备案号：示备影像 2026-0148 · 本站作品版权归创作者所有</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<!-- ===== 弹窗 ===== -->
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <button class="modal-close" type="button" data-close aria-label="关闭">×</button>
+    <h3 id="modalTitle">提示</h3>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '收起导航' : '展开导航');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 860){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 搜索反馈 ---------- */
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var tipEl = null;
+  if(searchInput){
+    tipEl = document.createElement('p');
+    tipEl.className = 'search-tip';
+    tipEl.style.width = '100%';
+    tipEl.style.order = '9';
+    var tools = searchInput.closest('.header-tools');
+    if(tools) tools.appendChild(tipEl);
+  }
+  function doSearch(){
+    if(!searchInput) return;
+    var q = searchInput.value.trim();
+    if(!q){
+      showToast('请输入关键词，例如：自然光、调色、隐藏部位');
+      if(tipEl) tipEl.textContent = '试试搜索：袖口 / 手腕 / 后颈 / 调色';
+      return;
+    }
+    var pool = ['袖口与光','窗边自然光','侧脸角度','定焦镜头横评','旧巷取景','调色录屏','薄光收集者','雾岛软糖','清晨薄光计划','影像规范'];
+    var hit = pool.filter(function(s){ return s.indexOf(q) > -1 || q.indexOf(s) > -1; });
+    if(hit.length){
+      showToast('找到 ' + hit.length + ' 条相关内容：' + hit.slice(0,2).join('、'));
+      if(tipEl) tipEl.textContent = '匹配内容：' + hit.slice(0,3).join(' / ');
+    }else{
+      showToast('暂未匹配到「' + q + '」，为你展示精选内容');
+      if(tipEl) tipEl.textContent = '未匹配到「' + q + '」，可试试：自然光 / 调色 / 取景';
+      var target = document.getElementById('videos');
+      if(target) target.scrollIntoView({behavior:'smooth', block:'start'});
+    }
+  }
+  if(searchBtn) searchBtn.addEventListener('click', doSearch);
+  if(searchInput) searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+
+  /* ---------- 点赞 / 收藏 ---------- */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      if(numEl){
+        var n = parseInt(numEl.textContent.replace(/[^\d]/g,''),10) || 0;
+        n = on ? n + 1 : Math.max(0, n - 1);
+        numEl.textContent = n.toLocaleString('en-US');
+      }
+      showToast(on ? '已点赞，感谢支持' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('[data-fav]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.innerHTML = on ? '❤ 已收藏' : '☆ 收藏';
+      if(btn.querySelector('.num') && on){ /* 保留数字结构 */ }
+      showToast(on ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* ---------- 弹窗系统 ---------- */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  var lastFocus = null;
+
+  function openModal(title, html){
+    lastFocus = document.activeElement;
+    modalTitle.textContent = title;
+    modalBody.innerHTML = html;
+    modal.classList.add('open');
+    document.body.style.overflow = 'hidden';
+    var closeBtn = modal.querySelector('[data-close]');
+    if(closeBtn) closeBtn.focus();
+  }
+  function closeModal(){
+    modal.classList.remove('open');
+    document.body.style.overflow = '';
+    if(lastFocus && lastFocus.focus) lastFocus.focus();
+  }
+  modal.addEventListener('click', function(e){
+    if(e.target === modal || e.target.hasAttribute('data-close')) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('open')) closeModal();
+  });
+  modalBody.addEventListener('click', function(e){
+    var t = e.target.closest('[data-copy-now]');
+    if(t){
+      var text = t.getAttribute('data-copy-now');
+      copyText(text);
+    }
+    var s = e.target.closest('[data-share-now]');
+    if(s){
+      showToast('已调起' + s.getAttribute('data-share-now') + '分享面板');
+      closeModal();
+    }
+  });
+
+  function copyText(text){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){
+        showToast('链接已复制，可分享给同好');
+      }).catch(function(){
+        showToast('复制失败，请手动选择链接');
+      });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制，可分享给同好'); }
+      catch(err){ showToast('复制失败，请手动选择链接'); }
+      document.body.removeChild(ta);
+    }
+  }
+
+  /* ---------- 各类弹窗内容 ---------- */
+  document.querySelectorAll('[data-modal]').forEach(function(btn){
+    btn.addEventListener('click', function(e){
+      e.preventDefault();
+      var type = btn.getAttribute('data-modal');
+      if(type === 'submit'){
+        openModal('投稿入口', '' +
+          '<p>提交作品前，请确认已备齐成片、拍摄说明与授权凭证。以下为投稿信息填写区，我们会按顺序进行初审、双人复核与抽检。</p>' +
+          '<label style="display:block;font-size:13px;font-weight:700;margin:10px 0 6px;">作品标题与拍摄说明</label>' +
+          '<textarea placeholder="例如：窗边薄光下的袖口细节，50mm，f/2.8，上午 8:40 自然光……"></textarea>' +
+          '<p style="margin-top:12px;font-size:12.5px;">正式提交请通过站内投稿表单，或联系官方内容团队。</p>' +
+          '<div class="share-row"><button type="button" data-close>稍后再填</button></div>');
+      }else if(type === 'share'){
+        openModal('分享官网', '' +
+          '<p>把拾光二次元官网分享给你身边的创作者，一起加入这场长期的清新影像记录。</p>' +
+          '<div class="share-row">' +
+            '<button type="button" data-share-now="微信">微信</button>' +
+            '<button type="button" data-share-now="微博">微博</button>' +
+            '<button type="button" data-share-now="QQ">QQ</button>' +
+            '<button type="button" data-copy-now="拾光二次元官方网站 · 二次元隐藏部位清新照片">复制链接</button>' +
+          '</div>');
+      }else if(type === 'comment'){
+        openModal('写评论', '' +
+          '<p>友善、具体的评论更有机会被创作者看到。涉及个人隐私与未授权内容的信息将被删除。</p>' +
+          '<textarea placeholder="说说这组清新影像最打动你的细节……"></textarea>' +
+          '<div class="share-row"><button type="button" data-share-now="评论">发布评论</button></div>');
+      }else if(type === 'feedback'){
+        openModal('意见反馈', '' +
+          '<p>发现内容问题或有功能建议，可以在这里反馈。我们会在三个工作日内给出回复。</p>' +
+          '<textarea placeholder="请描述你遇到的问题或建议，例如机位标注、审核说明、页面体验……"></textarea>' +
+          '<div class="share-row"><button type="button" data-share-now="反馈">提交反馈</button></div>');
+      }
+    });
+  });
+
+  /* ---------- 作者档案弹窗 ---------- */
+  var authorData = {
+    '薄光收集者': '专注窗边自然光与细节人像，作品 218 组，粉丝 24.6 万。长期更新拍摄手册，强调皮肤与布料的真实质感，是社区里最受欢迎的入门引路人之一。',
+    '北纬四十二度': '器材测评方向的创作者，作品 164 组，粉丝 19.2 万。坚持同机位、同光线对比，结论克制，被不少同行当作选镜参考。',
+    '雾岛软糖': '调色与后期方向创作者，作品 143 组，粉丝 16.8 万。完整录屏不跳剪，主张能机内解决的绝不交给后期，适合进阶拍摄者系统学习。',
+    '巷口观察员': '城市探索方向创作者，作品 96 组，粉丝 11.5 万。擅长在旧街巷里找到安静的光，每期标注机位、时段与拍摄礼仪。',
+    '海边放映机': '幕后记录方向创作者，作品 88 组，粉丝 9.4 万。把外拍的十二小时压缩成真实过程，不修饰失误，也不夸大成果。',
+    '官方编辑部': '品牌内容团队运营的官方账号，作品 312 组，粉丝 32.7 万。负责访谈、规范解读与专题企划发布，是社区了解审核边界的窗口。'
+  };
+  document.querySelectorAll('[data-author]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var name = btn.getAttribute('data-author');
+      openModal(name + ' · 创作者档案', '<p>' + (authorData[name] || '这位创作者正在完善档案。') + '</p>' +
+        '<p style="font-size:12.5px;">档案信息经本人确认，作品数据由官网内容后台每周更新。</p>' +
+        '<div class="share-row"><button type="button" data-close>关闭</button></div>');
+    });
+  });
+
+  /* ---------- 复制链接 ---------- */
+  document.querySelectorAll('[data-copy]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      copyText('拾光二次元官方网站 · 二次元隐藏部位清新照片专题');
+    });
+  });
+
+  /* ---------- 订阅表单 ---------- */
+  var subForm = document.getElementById('subForm');
+  var subMail = document.getElementById('subMail');
+  if(subForm){
+    subForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      var v = subMail.value.trim();
+      if(!v){
+        showToast('请填写邮箱或创作者昵称');
+        subMail.focus();
+        return;
+      }
+      showToast('订阅成功，下期企划要点将发送至订阅信息');
+      subMail.value = '';
+    });
+  }
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+  </html>
